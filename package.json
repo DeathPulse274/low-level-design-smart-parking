@@ -1,0 +1,17 @@
+{
+    "name": "smart-parking-lot",
+    "version": "1.0.0",
+    "description": "Low-level design for smart parking lot backend",
+    "main": "main.js",
+    "scripts": {
+        "start": "node main.js",
+        "test": "jest"
+    },
+    "dependencies": {
+        "sequelize": "^6.32.1",
+        "sqlite3": "^5.1.6"
+    },
+    "devDependencies": {
+        "jest": "^29.5.0"
+    }
+}
